@@ -16,7 +16,8 @@ To develop practical Excel skills and understand how recruitment data can be org
 The dashboard provides a visual overview of recruitment activities, including candidate applications, interview status, recruitment stages and hiring outcomes.
 
 
-![HR-Recruitment-Dashboard](HR Dashboard.png)
+![HR Recruitment Dashboard](<HR Dashboard.png>)
+
 
 ## Dashboard Features
 
